@@ -1,0 +1,16 @@
+Тут собрана различная полезная документация.
+
+### Docker
+* [Docker на Windows через Docker ToolBox](https://github.com/rsajob/docs/wiki/Docker-%D0%BD%D0%B0-Windows-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-Docker-ToolBox)
+### Gradle
+* [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
+### Git
+* [Работа с ветками](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-ветками)
+* [Git stash](https://github.com/iridiumhawk/docs/wiki/Git-stash)
+* [Git rebase](https://github.com/rsajob/docs/wiki/Git-rebase)
+* [Работа с сабмодулями](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-сабмодулями)
+* [Работа с удалёнными репозиоториями](https://github.com/rsajob/docs/wiki/Работа-с-удалёнными-репозиоториями)
+* [Коммиты](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Коммиты)
+* [Полезные ссылки по Git](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Полезные-ссылки-по-Git)
+* [Установка последний версии Git на CentOs](https://github.com/rsajob/docs/wiki/Установка-последний-версии-Git-на-CentOs)
+* [git pull с отменой текущих изменений (обновление на сервере)](https://github.com/rsajob/docs/wiki/%5Bgit%5D-git-pull-с-отменой-текущих-изменений-(обновление-на-сервере))
