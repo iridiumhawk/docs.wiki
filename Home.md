@@ -1,4 +1,4 @@
-##How to do
+## How to do
 
 ### Maven
 * [Установить артефакт в локальный репо](https://github.com/iridiumhawk/docs/wiki/Install-artifact-to-local-repo)
