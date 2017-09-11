@@ -11,6 +11,7 @@
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
 ### Git
+* [Параметры глобальной конфигурации](https://github.com/iridiumhawk/docs/wiki/Git-config)
 * [Работа с ветками](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-ветками)
 * [Git stash](https://github.com/iridiumhawk/docs/wiki/Git-stash)
 * [Git rebase](https://github.com/rsajob/docs/wiki/Git-rebase)
