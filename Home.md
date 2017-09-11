@@ -1,5 +1,8 @@
 ## How to do
 
+### Confluence
+* [Wiki разметка для графика](https://github.com/iridiumhawk/docs/wiki/Confluence-chart-macro)
+
 ### Maven
 * [Установить артефакт в локальный репо](https://github.com/iridiumhawk/docs/wiki/Install-artifact-to-local-repo)
 
