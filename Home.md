@@ -2,6 +2,7 @@
 
 ### Confluence
 * [Wiki разметка для графика](https://github.com/iridiumhawk/docs/wiki/Confluence-chart-macro)
+* [SSL from java](https://github.com/iridiumhawk/docs/wiki/Java-SSL)
 
 ### Maven
 * [Установить артефакт в локальный репо](https://github.com/iridiumhawk/docs/wiki/Install-artifact-to-local-repo)
