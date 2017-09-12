@@ -1,5 +1,9 @@
 ## How to do
 
+### Hibernate
+
+* [Проблема при загрузке коллекций EAGER](https://github.com/iridiumhawk/docs/wiki/Multiple-fetches-with-EAGER-type-in-Hibernate-with-JPA)
+
 ### Confluence
 * [Wiki разметка для графика](https://github.com/iridiumhawk/docs/wiki/Confluence-chart-macro)
 * [SSL from java](https://github.com/iridiumhawk/docs/wiki/Java-SSL)
