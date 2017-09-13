@@ -1,5 +1,9 @@
 ## How to do
 
+### Linux
+
+* [О командах linux](http://www.zabrosov.ru/)
+
 ### Hibernate
 
 * [Проблема при загрузке коллекций EAGER](https://github.com/iridiumhawk/docs/wiki/Multiple-fetches-with-EAGER-type-in-Hibernate-with-JPA)
