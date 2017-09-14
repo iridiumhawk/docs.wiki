@@ -1,5 +1,8 @@
 ## How to do
 
+### Java
+* [Добавить лог-аппендер в рантайме](https://github.com/iridiumhawk/docs/wiki/Log-appender-in-runtime)
+
 ### Linux
 
 * [О командах linux](http://www.zabrosov.ru/)
