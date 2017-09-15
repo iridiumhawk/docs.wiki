@@ -2,6 +2,7 @@
 
 ### Java
 * [Добавить лог-аппендер в рантайме](https://github.com/iridiumhawk/docs/wiki/Log-appender-in-runtime)
+* [Чтение текста из файла в одну строку](https://github.com/iridiumhawk/docs/wiki/Read-string-from-file)
 
 ### Linux
 
