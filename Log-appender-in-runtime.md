@@ -1,5 +1,5 @@
-
-```
+### Добавить например файловый аппендер в рантайме
+```java
 static void updateLogger(String file_name, String appender_name, String package_name){
 LoggerContext context = (LoggerContext) LogManager.getContext(false);
     Configuration configuration = context.getConfiguration();
@@ -22,12 +22,12 @@ LoggerContext context = (LoggerContext) LogManager.getContext(false);
 ```
 
 
-```
+```xml
 <File name="fileWriter_api" fileName="${LOG_DIR}/api.log" append="false">
   <PatternLayout pattern="${PATTERN}"/>
 </File>
 ```
 
-```
+```java
 updateLogger("log/api_new.log", "fileWriter_api", "my.package");
 ```
