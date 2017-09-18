@@ -32,4 +32,11 @@ public static String readResource(String fileName, final Charset encoding) {
     return result;
   }
 ```
-
+```java
+  public static String inputStreamToString(final InputStream is, Charset enc) throws IOException {
+    try(StringWriter writer = new StringWriter()) {
+      IOUtils.copy(is, writer, enc.name());
+      return writer.toString();
+    }
+  }
+```
