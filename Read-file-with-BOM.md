@@ -1,4 +1,11 @@
+### Проверить наличие BOM в начале файла и поставить кодировку, ему соответствующую, в противном случае поставить указанную кодировку.
+
 ```java
+import org.apache.commons.io.ByteOrderMark;
+import org.apache.commons.io.FilenameUtils;
+import org.apache.commons.io.IOUtils;
+import org.apache.commons.io.input.BOMInputStream;
+
 public static String readResource(String fileName, final Charset encoding) {
     String result;
 
