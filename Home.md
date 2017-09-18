@@ -4,6 +4,7 @@
 * [Добавить лог-аппендер в рантайме](https://github.com/iridiumhawk/docs/wiki/Log-appender-in-runtime)
 * [Чтение текста из файла в одну строку](https://github.com/iridiumhawk/docs/wiki/Read-string-from-file)
 * [Чтение файла с BOM/byte order marks](https://github.com/iridiumhawk/docs/wiki/Read-file-with-BOM)
+* [HEX представление строки](https://github.com/iridiumhawk/docs/wiki/String-to-HEX)
 
 ### Linux
 
