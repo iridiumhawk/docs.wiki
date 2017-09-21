@@ -13,6 +13,7 @@
 ### Hibernate
 
 * [Проблема при загрузке коллекций EAGER](https://github.com/iridiumhawk/docs/wiki/Multiple-fetches-with-EAGER-type-in-Hibernate-with-JPA)
+* [Удаление дочерней коллекции через JPQL не работает](https://github.com/iridiumhawk/docs/wiki/JPA:-JPQL-query-with-DELETE-does-not-delete-children-and-throws-an-exception)
 
 ### Confluence
 * [Wiki разметка для графика](https://github.com/iridiumhawk/docs/wiki/Confluence-chart-macro)
@@ -23,8 +24,10 @@
 
 ### Docker
 * [Docker на Windows через Docker ToolBox](https://github.com/rsajob/docs/wiki/Docker-%D0%BD%D0%B0-Windows-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-Docker-ToolBox)
+
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
+
 ### Git
 * [Параметры глобальной конфигурации](https://github.com/iridiumhawk/docs/wiki/Git-config)
 * [Работа с ветками](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-ветками)
