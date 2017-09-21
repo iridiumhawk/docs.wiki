@@ -1,4 +1,4 @@
-### All file to one string
+### The whole file in one line, just java
 ```java
 byte[] fileBytes = Files.readAllBytes(Paths.get(fileAbsolutePath));
         String s = new String(fileBytes, StandardCharsets.UTF_8);
@@ -18,7 +18,7 @@ String s = IOUtils.toString(is, StandardCharsets.UTF_8);
 }
 ```
 
-### Strange
+### Strange one
 ```java
 String content = (new BufferedReader(new InputStreamReader(new FileInputStream("myfile")))).lines()
             .collect(() -> new StringBuilder(),
