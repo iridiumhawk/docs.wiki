@@ -1,8 +1,8 @@
 Получаем hash **всего** объекта в виде строки:
 
 ```java 
-try (ByteArrayOutputStream baos = new ByteArrayOutputStream(); ObjectOutputStream oos = new ObjectOutputStream(
-        baos)) {
+try (ByteArrayOutputStream baos = new ByteArrayOutputStream(); 
+     ObjectOutputStream oos = new ObjectOutputStream(baos)) {
       oos.writeObject(object);
       MessageDigest md = MessageDigest.getInstance("SHA1");
       byte[] digest = md.digest(baos.toByteArray());
