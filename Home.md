@@ -7,7 +7,7 @@
 * [HEX представление строки](https://github.com/iridiumhawk/docs/wiki/String-to-HEX)
 * [Неправильная кодировка при запуске surefire тестов](https://github.com/iridiumhawk/docs/wiki/Wrong-encoding-in-surefire-tests)
 * [Генерировать классы из XSD файла](https://github.com/iridiumhawk/docs/wiki/Java-classes-from-XSD)
-* [Получить hash для объекта, одинаковый всегда, даже после перезапуска JVM]()
+* [Получить hash для объекта, одинаковый всегда, даже после перезапуска JVM](https://github.com/iridiumhawk/docs/wiki/Get-a-hash-from-the-object)
 
 ### Linux
 
