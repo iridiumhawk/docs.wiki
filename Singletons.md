@@ -26,6 +26,8 @@ public final class Foo implements Serializable {
     }
 }
 ```
+Deserialization destroys the singleton pattern, to overcome this scenario all we need to do it provide the implementation of readResolve() method.
+After this you will notice that hashCode of both the instances are same in test program.
 
 Enum:
 ```java
