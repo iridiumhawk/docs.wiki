@@ -9,6 +9,7 @@
 * [Генерировать классы из XSD файла](https://github.com/iridiumhawk/docs/wiki/Java-classes-from-XSD)
 * [Получить hash для объекта, одинаковый всегда, даже после перезапуска JVM](https://github.com/iridiumhawk/docs/wiki/Get-a-hash-from-the-object)
 * [Прочитать весь файл целиком](https://github.com/iridiumhawk/docs/wiki/Read-all-file-content-from-disk)
+* [Отфильтровать файлы по расширению](https://github.com/iridiumhawk/docs/wiki/Filter-files-by-extension)
 
 ### Linux
 
