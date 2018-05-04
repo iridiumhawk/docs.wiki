@@ -28,6 +28,7 @@
 
 ### Maven
 * [Установить артефакт в локальный репо](https://github.com/iridiumhawk/docs/wiki/Install-artifact-to-local-repo)
+* [Установить версию java](https://github.com/iridiumhawk/docs/wiki/Properties-for-setting-version-of-java)
 
 ### Docker
 * [Docker на Windows через Docker ToolBox](https://github.com/rsajob/docs/wiki/Docker-%D0%BD%D0%B0-Windows-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-Docker-ToolBox)
