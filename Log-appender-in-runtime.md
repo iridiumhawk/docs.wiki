@@ -1,17 +1,9 @@
 ### Добавить консольный аппендер в рантайме:
 
 ```java
-public void setLogLevel(String logParameters) {
+public void setLogLevel(String logParameters, Map<String, Level> parameters) {
 
-    Map<String, Level> parameters = null;
-    try {
-      parameters = parseParameters(logParameters);
-    } catch (InvalidPropertiesFormatException e) {
-      log.error("Set log level aborted, {}", e.getMessage());
-      return;
-    }
-
-    for (Entry<String, Level> stringLevelEntry : parameters.entrySet()) {
+      for (Entry<String, Level> stringLevelEntry : parameters.entrySet()) {
       changeLogLevel(stringLevelEntry.getKey(), stringLevelEntry.getValue());
     }
   }
