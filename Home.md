@@ -14,6 +14,7 @@
 * [Читать файлы из classpath](https://github.com/iridiumhawk/docs/wiki/Read-files-from-classpath)
 * [Синглтоны](https://github.com/iridiumhawk/docs/wiki/Singletons)
 * [Thyme---Spring](https://github.com/iridiumhawk/docs/wiki/Thyme---Spring)
+* [Spring Boot default configuration example](https://github.com/iridiumhawk/docs/wiki/Spring-Boot-default-configuration)
 
 ### Linux
 
