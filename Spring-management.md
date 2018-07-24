@@ -1,3 +1,4 @@
+```
 # log config
 #logging.level.* = DEBUG
 #logging.pattern.level = %5p %27X{reqId}
@@ -24,3 +25,4 @@ security.user.password=password
 
 spring.jpa.properties.hibernate.hbm2ddl.auto=update
 spring.jpa.show-sql = true
+```
