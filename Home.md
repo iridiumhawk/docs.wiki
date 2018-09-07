@@ -16,6 +16,7 @@
 * [Синглтоны](https://github.com/iridiumhawk/docs/wiki/Singletons)
 * [Thyme---Spring](https://github.com/iridiumhawk/docs/wiki/Thyme---Spring)
 * [Spring Boot default configuration example](https://github.com/iridiumhawk/docs/wiki/Spring-Boot-default-configuration)
+* [Jenkins and plugins](https://github.com/iridiumhawk/docs/wiki/JenkinsFile)
 
 ### Linux
 
